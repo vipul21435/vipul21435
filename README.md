@@ -7,14 +7,15 @@ CS from IIIT Delhi, 2025. Based in Delhi.
 ### Work
 
 **Handshake**, since July 2026.
+I work on human data, specializing in designing, developing, and evaluating complex AI systems, with a strong focus on coding-agent capabilities, autonomous problem-solving, and reproducible software environments.
 
-I build projects for coding-agent evaluation. Each one ships self-contained: a digest-pinned Dockerfile that builds the environment for both the agent and the verifier, a reference solution that solves the problem by genuine computation, and a test suite that grades real output instead of matching strings. Everything goes in as a pull request and iterates against automated review gates until every check is green.
+I develop end-to-end evaluation projects for coding agents, building self-contained execution environments, digest-pinned Docker images, computational reference solutions, and rigorous test suites that evaluate actual correctness rather than superficial output matching. I take projects through the complete engineering lifecycle, from problem design and implementation to pull-request submission and iterative refinement against automated quality gates.
 
-The design problem is the interesting part. A task is only hard if the naive reading of the data looks correct and is wrong, the deciding cases are hidden from the sample but fully determined by it, and the result is still gradeable byte-exact. That has meant generating synthetic corpora and then proving they admit exactly one consistent interpretation, and recovering hidden structure with integer linear algebra and modular arithmetic.
+My work also involves designing challenging algorithmic benchmarks where conventional approaches fail, while ensuring that every problem has a mathematically defensible and uniquely verifiable solution. This includes synthetic data generation, mathematical consistency proofs, integer linear algebra, modular arithmetic, and hidden-structure reconstruction.
 
-I also build reproducible environments for arbitrary open-source repositories at a specific historical commit: pinning dependencies until a suite that failed before the fix passes after it, then wrapping it in tooling. Per-repository build recipes, collision detection against a shared ledger, build locks, dedupe caches.
+Additionally, I engineer reproducible build and testing infrastructure for open-source repositories at specific historical commits, resolving dependency constraints and validating fixes against previously failing test suites. I have built supporting automation for repository-specific build pipelines, dependency isolation, collision detection, shared ledgers, concurrency locks, and deduplication caching.
 
-Every submission I have made across these programmes has been accepted. 100%.
+Achievement: Maintained a 100% acceptance rate across all submissions in these programmes, demonstrating consistent engineering quality, technical rigor, and reliability.
 
 **Scale AI**, July 2025 to July 2026.
 
