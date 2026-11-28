@@ -8,7 +8,7 @@ CS from IIIT Delhi, 2025. Based in Delhi.
 
 **Handshake**, since July 2026.
 
-I build hard, verifiable projects for coding-agent evaluation. Each one ships self-contained: a digest-pinned Dockerfile that builds the environment for both the agent and the verifier, a reference solution that solves the problem by genuine computation, and a test suite that grades real output instead of matching strings. Everything goes in as a pull request and iterates against automated review gates until every check is green.
+I build projects for coding-agent evaluation. Each one ships self-contained: a digest-pinned Dockerfile that builds the environment for both the agent and the verifier, a reference solution that solves the problem by genuine computation, and a test suite that grades real output instead of matching strings. Everything goes in as a pull request and iterates against automated review gates until every check is green.
 
 The design problem is the interesting part. A task is only hard if the naive reading of the data looks correct and is wrong, the deciding cases are hidden from the sample but fully determined by it, and the result is still gradeable byte-exact. That has meant generating synthetic corpora and then proving they admit exactly one consistent interpretation, and recovering hidden structure with integer linear algebra and modular arithmetic.
 
