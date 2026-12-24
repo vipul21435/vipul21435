@@ -117,6 +117,7 @@ Tools for building and checking the data that trains and evaluates models: annot
 - [datasieve](https://github.com/vipul21435/datasieve): validates and deduplicates SFT and preference records (fork of text-dedup).
 - [divscore](https://github.com/vipul21435/divscore): measures the diversity of a text dataset at a fixed budget of tokens, so datasets of different sizes compare.
 - [labelnoise](https://github.com/vipul21435/labelnoise): estimates how many labels in a dataset are wrong and ranks the records most likely mislabelled.
+- [nextbatch](https://github.com/vipul21435/nextbatch): chooses which records to label next from scores and embeddings, and simulates the choice against random.
 - [qasample](https://github.com/vipul21435/qasample): acceptance sampling for data quality: how many records to inspect and what error count to tolerate.
 - [scriptmix](https://github.com/vipul21435/scriptmix): profiles writing scripts and code-switching in multilingual text, with care for Indian languages.
 - [sftlint](https://github.com/vipul21435/sftlint): lints chat, SFT and tool-calling datasets: turn structure, tool calls, PII and secrets, lengths and duplicates.
