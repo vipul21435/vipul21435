@@ -127,6 +127,7 @@ Tools for building and checking the data that trains and evaluates models: annot
 - [shiftscan](https://github.com/vipul21435/shiftscan): two-sample tests for text datasets: is there a shift, how large against a split-half baseline, and what drives it.
 - [snippetcheck](https://github.com/vipul21435/snippetcheck): checks the code inside instruction and chat datasets statically, without running it.
 - [splitguard](https://github.com/vipul21435/splitguard): finds records, near-duplicates and groups that leak between dataset splits, and re-splits without them.
+- [stablesample](https://github.com/vipul21435/stablesample): draws the sample that goes to annotation by hashing ids, so it can be reproduced, extended and weighted back.
 - [textdamage](https://github.com/vipul21435/textdamage): finds mojibake, invisible characters and other encoding damage in text datasets, and repairs only what is safe.
 - [trajdistill](https://github.com/vipul21435/trajdistill): selects, cleans and converts coding-agent trajectories into training samples, with every filter counted.
 
