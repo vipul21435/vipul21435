@@ -6,6 +6,9 @@ CS from IIIT Delhi, 2025. Based in Delhi.
 
 ### Work
 
+**Human data programmes**, since November 2026.
+Client work on AI behaviour and agent safety: labelling AI assistant conversations against written behaviour policies, reading full agent runs to decide whether the agent did anything unsafe, and reviewing the rubrics that automated graders score with. Described without client details [on my site](https://vipul21435.github.io/projects/human-data.html).
+
 **Handshake**, since July 2026.
 I work on human data, specializing in designing, developing, and evaluating complex AI systems, with a strong focus on coding-agent capabilities, autonomous problem-solving, and reproducible software environments.
 
@@ -29,64 +32,100 @@ Lead reviewer on more than half the projects I got put on, including multi-model
 
 ### Open-source tools for AI training data and evaluation
 
-Tools for building and checking the data that trains and evaluates models, mostly for coding agents. The newer ones report their results on public data such as SWE-bench, MT-Bench and HumanEval, with the commands that reproduce them.
+Tools for building and checking the data that trains and evaluates models: annotation quality, agent log review, evaluation statistics, coding-agent benchmarks and training data quality. Many report their results on public data such as SWE-bench, MT-Bench and HumanEval, with the commands that reproduce them. The December 2026 tools use seeded simulations and their own small labelled corpora, and say so.
+
+<!-- tools:start -->
+**Annotation and human data**
+
+- [agreeplan](https://github.com/vipul21435/agreeplan): sample-size planning for agreement studies, and diagnosis of kappa values that look wrong.
+- [annovalid](https://github.com/vipul21435/annovalid): validates an annotation export against a declarative rule file: allowed values, conditional fields, lengths and row groups.
+- [critstats](https://github.com/vipul21435/critstats): item analysis for applied rubrics: criteria that never fire, duplicate each other or fail to separate responses.
+- [labelfuse](https://github.com/vipul21435/labelfuse): turns several annotators' labels into one label with a probability, and reports which annotators and items not to trust.
+- [masiagree](https://github.com/vipul21435/masiagree): agreement for multi-label annotation: Krippendorff's alpha with MASI and Jaccard distances, and per-label agreement.
+- [quotecheck](https://github.com/vipul21435/quotecheck): checks that the quotations cited as evidence in annotation notes really occur in the source text.
+- [raterfit](https://github.com/vipul21435/raterfit): many-facet Rasch model for rubric scores: rater severity, fit statistics and fair averages.
+- [rationalelint](https://github.com/vipul21435/rationalelint): lints the written reasons beside labels: copy-pasted, templated, empty and contradictory ones first.
+- [rubricops](https://github.com/vipul21435/rubricops): versioned weighted rubrics and inter-rater agreement (Cohen, Fleiss, Krippendorff) with bootstrap intervals.
+- [spanagree](https://github.com/vipul21435/spanagree): agreement and typed error counts (boundary, label, missed, extra) for labelled text spans.
+- [voteplan](https://github.com/vipul21435/voteplan): how many annotators should label each item: exact accuracy and cost of plurality, adaptive and adjudicated schemes.
+
+**Agent monitoring and log review**
+
+- [leaktrace](https://github.com/vipul21435/leaktrace): traces a secret value from where an agent saw it to any later action that sent it out, across common encodings.
+- [refusalscan](https://github.com/vipul21435/refusalscan): classifies responses as refusal, partial or full compliance with inspectable rules, audited against human labels.
 
 **Evaluation statistics and judges**
 
-- [calibcheck](https://github.com/vipul21435/calibcheck): measures how well a model's stated confidence matches how often it is right, with intervals and held-out recalibration checks.
+- [anspick](https://github.com/vipul21435/anspick): extracts final answers from model output with documented rules and measures what the extractor does to a score.
+- [calibcheck](https://github.com/vipul21435/calibcheck): how well a model's stated confidence matches how often it is right, with held-out recalibration checks.
+- [datecut](https://github.com/vipul21435/datecut): compares benchmark success before and after a cutoff date, adjusted for item difficulty and source.
 - [evalstats](https://github.com/vipul21435/evalstats): error bars, paired comparisons, pass@k and sample-size planning for per-item evaluation results.
-- [evalstop](https://github.com/vipul21435/evalstop): monitors a running evaluation with intervals and tests that stay valid however often you look, so a run can stop once the answer is settled.
-- [irtbench](https://github.com/vipul21435/irtbench): fits item response models to benchmark results to find which items separate models and how small a subset of items predicts the full score.
+- [evalstop](https://github.com/vipul21435/evalstop): intervals and tests that stay valid however often you look, so a run can stop once the answer is settled.
+- [flipscan](https://github.com/vipul21435/flipscan): finds the items a new version broke that the old one got right: flip table, negative flip rate, exact McNemar.
+- [irtbench](https://github.com/vipul21435/irtbench): item response models for benchmark results: which items separate models, and how small a subset predicts the full score.
 - [judgebias](https://github.com/vipul21435/judgebias): audits an LLM judge for position bias, length bias, self-preference and agreement with human labels.
 - [mcqaudit](https://github.com/vipul21435/mcqaudit): measures what a multiple-choice benchmark gives away before any model reads the question.
-- [metaeval](https://github.com/vipul21435/metaeval): correlates automatic metric or grader scores with human ratings, with the grouping stated and an interval on every number.
-- [ppieval](https://github.com/vipul21435/ppieval): estimates a human-judged quantity from a few human labels plus an automatic judge's scores, with an interval that stays valid when the judge is biased.
+- [metaeval](https://github.com/vipul21435/metaeval): correlates metric or grader scores with human ratings, with the grouping stated and an interval on every number.
+- [pairplan](https://github.com/vipul21435/pairplan): plans pairwise comparisons for a ranking: which pairs next, how many votes, and when the ranking is settled.
+- [ppieval](https://github.com/vipul21435/ppieval): estimates a human-judged quantity from a few human labels plus a judge's scores, valid when the judge is biased.
 - [prefpairs](https://github.com/vipul21435/prefpairs): pairwise preference data with Bradley-Terry and Elo rankings and cluster-bootstrap intervals.
-- [rankstable](https://github.com/vipul21435/rankstable): aggregates model scores over several benchmarks under different rules and measures how stable the ranking is.
-- [retrievalstats](https://github.com/vipul21435/retrievalstats): scores retrieval runs against relevance judgments, with paired tests and control for multiple comparisons.
-- [rubricops](https://github.com/vipul21435/rubricops): versioned weighted rubrics and inter-rater agreement (Cohen, Fleiss, Krippendorff) with bootstrap intervals.
+- [rankstable](https://github.com/vipul21435/rankstable): aggregates scores over several benchmarks under different rules and measures how stable the ranking is.
+- [repvar](https://github.com/vipul21435/repvar): separates item variance from rerun variance in repeated benchmark runs and plans the split between them.
+- [retrievalstats](https://github.com/vipul21435/retrievalstats): retrieval metrics against relevance judgments, with paired tests and control for multiple comparisons.
+- [slicescan](https://github.com/vipul21435/slicescan): finds the metadata slices where a model's score differs from the rest, with the multiple-testing correction applied.
+- [softeval](https://github.com/vipul21435/softeval): scores predictions against the distribution of several annotators' labels instead of one majority label.
 
 **Coding-agent evaluation**
 
-- [agentenv](https://github.com/vipul21435/agentenv): a gym-style environment for tool-using LLM agents with seeded, verifiable tasks (fork of mini-swe-agent).
-- [awesome-coding-agent-evals](https://github.com/vipul21435/awesome-coding-agent-evals): a curated list of benchmarks, harnesses, datasets and papers, each checked at its source with its year and licence.
-- [callmatch](https://github.com/vipul21435/callmatch): compares the function calls a model produced with the calls that were acceptable and classifies every miss.
-- [evaltable](https://github.com/vipul21435/evaltable): reads the result files of public evaluation harnesses into one per-item table and checks runs for differences that make their scores incomparable.
+- [agentenv](https://github.com/vipul21435/agentenv): a gym-style environment for tool-using agents with seeded, verifiable tasks (fork of mini-swe-agent).
+- [awesome-coding-agent-evals](https://github.com/vipul21435/awesome-coding-agent-evals): a curated list of benchmarks, harnesses, datasets and papers, each checked at its source.
+- [callmatch](https://github.com/vipul21435/callmatch): compares the function calls a model produced with the acceptable ones and classifies every miss.
+- [evaltable](https://github.com/vipul21435/evaltable): reads result files of public evaluation harnesses into one per-item table and checks runs for incomparable settings.
+- [flakestat](https://github.com/vipul21435/flakestat): failure-rate intervals, flaky classification and rerun planning from repeated test runs.
 - [graderguard](https://github.com/vipul21435/graderguard): audits benchmark graders for reward-hacking holes, weak tests (by mutation testing) and flakiness.
-- [hunkfix](https://github.com/vipul21435/hunkfix): parses a unified diff strictly, reports every way it is malformed, and repairs what can be repaired without touching the added and removed lines.
+- [hunkfix](https://github.com/vipul21435/hunkfix): parses a unified diff strictly, reports every way it is malformed, and repairs what can be repaired safely.
 - [patchsim](https://github.com/vipul21435/patchsim): measures how far similarity to the gold patch goes as a proxy for correctness, checked against test outcomes.
-- [polluterfind](https://github.com/vipul21435/polluterfind): finds a minimal set of tests whose earlier execution makes another pytest test fail, by delta debugging over the test order.
+- [polluterfind](https://github.com/vipul21435/polluterfind): finds a minimal set of tests whose earlier execution makes another pytest test fail, by delta debugging.
+- [stepbudget](https://github.com/vipul21435/stepbudget): success rate of an agent as a function of its step or cost limit, with limit-reached runs treated as censored.
 - [trajlens](https://github.com/vipul21435/trajlens): reads agent trajectories from open formats, measures behaviour and labels failures with the steps that show them.
 - [trapforge](https://github.com/vipul21435/trapforge): verifiable adversarial data tasks with exact integer arithmetic and re-checkable certificates.
-- [verifybench](https://github.com/vipul21435/verifybench): an evaluation harness for LLM-generated code with sandboxed pass@k scoring (fork of openai/human-eval).
+- [verifybench](https://github.com/vipul21435/verifybench): an evaluation harness for generated code with sandboxed pass@k scoring (fork of openai/human-eval).
 
 **Benchmark tasks from real repositories**
 
 - [cargorewind](https://github.com/vipul21435/cargorewind): rebuilds a Rust crate at a historical commit and verifies that a fix flips its tests from failing to passing.
 - [commitminer](https://github.com/vipul21435/commitminer): mines and ranks candidate fail-to-pass tasks from repository history.
 - [issuelint](https://github.com/vipul21435/issuelint): checks issue-to-fix tasks for solution leaks, test leaks, location hints, underspecification and scope gaps.
-- [patchmin](https://github.com/vipul21435/patchmin): delta debugging over the hunks and lines of a fix, down to the minimal subset that still turns the target tests green.
+- [patchmin](https://github.com/vipul21435/patchmin): delta debugging over the hunks and lines of a fix, down to the minimal subset that still turns the tests green.
 - [reporewind](https://github.com/vipul21435/reporewind): resolves Python fix commits and pull requests into exact source and test patches.
 - [taskgate](https://github.com/vipul21435/taskgate): a CLI and GitHub Action that checks pull requests adding benchmark tasks.
-- [taskledger](https://github.com/vipul21435/taskledger): schema validation and lint rules for benchmark task definitions.
-- [testlogs](https://github.com/vipul21435/testlogs): parses pytest, unittest, jest, vitest, mocha, node:test, TAP, JUnit XML, go test and cargo test output into per-test results, and diffs two runs.
+- [taskledger](https://github.com/vipul21435/taskledger): schema validation, lint rules and content hashing for benchmark task definitions.
+- [testlogs](https://github.com/vipul21435/testlogs): parses the output of ten test runners into per-test results and diffs two runs.
 
 **Training data quality**
 
-- [chatconv](https://github.com/vipul21435/chatconv): converts conversations between common chat-data formats and reports which parts the target format could not carry.
+- [chatconv](https://github.com/vipul21435/chatconv): converts conversations between common chat-data formats and reports what the target format could not carry.
 - [contamscan](https://github.com/vipul21435/contamscan): measures how much of an evaluation set appears in a training corpus with published n-gram overlap methods.
+- [copyspan](https://github.com/vipul21435/copyspan): measures how much of an output text is copied from its source: fragments, coverage, density and novel n-grams.
 - [datadelta](https://github.com/vipul21435/datadelta): aligns the records of two versions of a dataset and reports what was added, removed and edited, field by field.
 - [datasieve](https://github.com/vipul21435/datasieve): validates and deduplicates SFT and preference records (fork of text-dedup).
-- [divscore](https://github.com/vipul21435/divscore): measures the diversity of a text dataset at a fixed budget of tokens or texts, so datasets of different sizes can be compared.
-- [labelfuse](https://github.com/vipul21435/labelfuse): turns several annotators' labels into one label with a probability, and reports which annotators and items not to trust.
-- [sftlint](https://github.com/vipul21435/sftlint): lints chat, SFT and tool-calling datasets: turn structure, tool calls against their schemas, PII and secrets, lengths and duplicates.
-- [snippetcheck](https://github.com/vipul21435/snippetcheck): checks the code inside instruction and chat datasets statically (syntax, undefined names, truncation) without running it.
-- [trajdistill](https://github.com/vipul21435/trajdistill): selects, cleans and converts coding-agent trajectories into chat-format training samples and reports what each filter removed.
+- [divscore](https://github.com/vipul21435/divscore): measures the diversity of a text dataset at a fixed budget of tokens, so datasets of different sizes compare.
+- [labelnoise](https://github.com/vipul21435/labelnoise): estimates how many labels in a dataset are wrong and ranks the records most likely mislabelled.
+- [qasample](https://github.com/vipul21435/qasample): acceptance sampling for data quality: how many records to inspect and what error count to tolerate.
+- [scriptmix](https://github.com/vipul21435/scriptmix): profiles writing scripts and code-switching in multilingual text, with care for Indian languages.
+- [sftlint](https://github.com/vipul21435/sftlint): lints chat, SFT and tool-calling datasets: turn structure, tool calls, PII and secrets, lengths and duplicates.
+- [shiftscan](https://github.com/vipul21435/shiftscan): two-sample tests for text datasets: is there a shift, how large against a split-half baseline, and what drives it.
+- [snippetcheck](https://github.com/vipul21435/snippetcheck): checks the code inside instruction and chat datasets statically, without running it.
+- [splitguard](https://github.com/vipul21435/splitguard): finds records, near-duplicates and groups that leak between dataset splits, and re-splits without them.
+- [textdamage](https://github.com/vipul21435/textdamage): finds mojibake, invisible characters and other encoding damage in text datasets, and repairs only what is safe.
+- [trajdistill](https://github.com/vipul21435/trajdistill): selects, cleans and converts coding-agent trajectories into training samples, with every filter counted.
 
 **Other**
 
-- [recallmcp](https://github.com/vipul21435/recallmcp): a local-first RAG service with hybrid FAISS and BM25 retrieval.
+- [recallmcp](https://github.com/vipul21435/recallmcp): a local-first RAG service with hybrid FAISS and BM25 retrieval (fork).
 - [shotproof](https://github.com/vipul21435/shotproof): records a screen interaction as a GIF and checks it against explicit limits.
+
+<!-- tools:end -->
 
 ### Things I have built
 
