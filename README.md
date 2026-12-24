@@ -40,6 +40,7 @@ Tools for building and checking the data that trains and evaluates models: annot
 - [agreeplan](https://github.com/vipul21435/agreeplan): sample-size planning for agreement studies, and diagnosis of kappa values that look wrong.
 - [annovalid](https://github.com/vipul21435/annovalid): validates an annotation export against a declarative rule file: allowed values, conditional fields, lengths and row groups.
 - [critstats](https://github.com/vipul21435/critstats): item analysis for applied rubrics: criteria that never fire, duplicate each other or fail to separate responses.
+- [goldprobe](https://github.com/vipul21435/goldprobe): annotator quality from hidden known-answer items: exact intervals, shrinkage, sequential tests and exposure checks.
 - [labelfuse](https://github.com/vipul21435/labelfuse): turns several annotators' labels into one label with a probability, and reports which annotators and items not to trust.
 - [masiagree](https://github.com/vipul21435/masiagree): agreement for multi-label annotation: Krippendorff's alpha with MASI and Jaccard distances, and per-label agreement.
 - [quotecheck](https://github.com/vipul21435/quotecheck): checks that the quotations cited as evidence in annotation notes really occur in the source text.
