@@ -45,6 +45,7 @@ Tools for building and checking the data that trains and evaluates models: annot
 - [quotecheck](https://github.com/vipul21435/quotecheck): checks that the quotations cited as evidence in annotation notes really occur in the source text.
 - [raterfit](https://github.com/vipul21435/raterfit): many-facet Rasch model for rubric scores: rater severity, fit statistics and fair averages.
 - [rationalelint](https://github.com/vipul21435/rationalelint): lints the written reasons beside labels: copy-pasted, templated, empty and contradictory ones first.
+- [rubriclint](https://github.com/vipul21435/rubriclint): lints scoring rubrics for criteria that cannot be graded consistently: vague, double-barrelled, overlapping.
 - [rubricops](https://github.com/vipul21435/rubricops): versioned weighted rubrics and inter-rater agreement (Cohen, Fleiss, Krippendorff) with bootstrap intervals.
 - [spanagree](https://github.com/vipul21435/spanagree): agreement and typed error counts (boundary, label, missed, extra) for labelled text spans.
 - [taxocheck](https://github.com/vipul21435/taxocheck): validates a label hierarchy and scores labels and agreement with the tree distance taken into account.
