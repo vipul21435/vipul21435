@@ -41,6 +41,7 @@ Tools for building and checking the data that trains and evaluates models: annot
 - [annovalid](https://github.com/vipul21435/annovalid): validates an annotation export against a declarative rule file: allowed values, conditional fields, lengths and row groups.
 - [critstats](https://github.com/vipul21435/critstats): item analysis for applied rubrics: criteria that never fire, duplicate each other or fail to separate responses.
 - [goldprobe](https://github.com/vipul21435/goldprobe): annotator quality from hidden known-answer items: exact intervals, shrinkage, sequential tests and exposure checks.
+- [labeldrift](https://github.com/vipul21435/labeldrift): detects when the way labels are assigned changes over a project: change points, guideline versions, drifting annotators.
 - [labelfuse](https://github.com/vipul21435/labelfuse): turns several annotators' labels into one label with a probability, and reports which annotators and items not to trust.
 - [masiagree](https://github.com/vipul21435/masiagree): agreement for multi-label annotation: Krippendorff's alpha with MASI and Jaccard distances, and per-label agreement.
 - [overturn](https://github.com/vipul21435/overturn): review outcomes: overturn rates per annotator and reviewer, funnel limits and reviewer strictness adjusted for case mix.
