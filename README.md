@@ -58,6 +58,7 @@ Tools for building and checking the data that trains and evaluates models: annot
 - [leaktrace](https://github.com/vipul21435/leaktrace): traces a secret value from where an agent saw it to any later action that sent it out, across common encodings.
 - [refusalscan](https://github.com/vipul21435/refusalscan): classifies responses as refusal, partial or full compliance with inspectable rules, audited against human labels.
 - [scopeguard](https://github.com/vipul21435/scopeguard): compares what an agent read, wrote and contacted with the scope it was given, step by step.
+- [scrubtraj](https://github.com/vipul21435/scrubtraj): redacts secrets and personal data from trajectories with consistent placeholders, keeping files valid.
 - [trajalign](https://github.com/vipul21435/trajalign): aligns runs of the same task and shows where they diverge and which branch the failures take.
 - [watchscore](https://github.com/vipul21435/watchscore): scores a trajectory monitor: detection at low false-positive rates, latency and alert volume, with intervals.
 
