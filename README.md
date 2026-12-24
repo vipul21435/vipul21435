@@ -43,6 +43,7 @@ Tools for building and checking the data that trains and evaluates models: annot
 - [goldprobe](https://github.com/vipul21435/goldprobe): annotator quality from hidden known-answer items: exact intervals, shrinkage, sequential tests and exposure checks.
 - [labelfuse](https://github.com/vipul21435/labelfuse): turns several annotators' labels into one label with a probability, and reports which annotators and items not to trust.
 - [masiagree](https://github.com/vipul21435/masiagree): agreement for multi-label annotation: Krippendorff's alpha with MASI and Jaccard distances, and per-label agreement.
+- [overturn](https://github.com/vipul21435/overturn): review outcomes: overturn rates per annotator and reviewer, funnel limits and reviewer strictness adjusted for case mix.
 - [quotecheck](https://github.com/vipul21435/quotecheck): checks that the quotations cited as evidence in annotation notes really occur in the source text.
 - [raterfit](https://github.com/vipul21435/raterfit): many-facet Rasch model for rubric scores: rater severity, fit statistics and fair averages.
 - [rationalelint](https://github.com/vipul21435/rationalelint): lints the written reasons beside labels: copy-pasted, templated, empty and contradictory ones first.
