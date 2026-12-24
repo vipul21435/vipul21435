@@ -47,6 +47,7 @@ Tools for building and checking the data that trains and evaluates models: annot
 - [rationalelint](https://github.com/vipul21435/rationalelint): lints the written reasons beside labels: copy-pasted, templated, empty and contradictory ones first.
 - [rubricops](https://github.com/vipul21435/rubricops): versioned weighted rubrics and inter-rater agreement (Cohen, Fleiss, Krippendorff) with bootstrap intervals.
 - [spanagree](https://github.com/vipul21435/spanagree): agreement and typed error counts (boundary, label, missed, extra) for labelled text spans.
+- [taxocheck](https://github.com/vipul21435/taxocheck): validates a label hierarchy and scores labels and agreement with the tree distance taken into account.
 - [voteplan](https://github.com/vipul21435/voteplan): how many annotators should label each item: exact accuracy and cost of plurality, adaptive and adjudicated schemes.
 
 **Agent monitoring and log review**
