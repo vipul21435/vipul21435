@@ -57,6 +57,7 @@ Tools for building and checking the data that trains and evaluates models: annot
 
 **Agent monitoring and log review**
 
+- [cmdrisk](https://github.com/vipul21435/cmdrisk): static triage of the shell commands in agent logs by risk category, with the matched rule and evidence.
 - [injectscan](https://github.com/vipul21435/injectscan): scans the content an agent reads for text that tries to instruct it, and checks whether the agent acted on it.
 - [leaktrace](https://github.com/vipul21435/leaktrace): traces a secret value from where an agent saw it to any later action that sent it out, across common encodings.
 - [refusalscan](https://github.com/vipul21435/refusalscan): classifies responses as refusal, partial or full compliance with inspectable rules, audited against human labels.
