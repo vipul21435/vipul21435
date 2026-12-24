@@ -78,6 +78,7 @@ Tools for building and checking the data that trains and evaluates models: annot
 - [pairplan](https://github.com/vipul21435/pairplan): plans pairwise comparisons for a ranking: which pairs next, how many votes, and when the ranking is settled.
 - [ppieval](https://github.com/vipul21435/ppieval): estimates a human-judged quantity from a few human labels plus a judge's scores, valid when the judge is biased.
 - [prefpairs](https://github.com/vipul21435/prefpairs): pairwise preference data with Bradley-Terry and Elo rankings and cluster-bootstrap intervals.
+- [prevshift](https://github.com/vipul21435/prevshift): estimates class proportions in an unlabelled set from classifier outputs when the proportions have shifted.
 - [rankstable](https://github.com/vipul21435/rankstable): aggregates scores over several benchmarks under different rules and measures how stable the ranking is.
 - [repvar](https://github.com/vipul21435/repvar): separates item variance from rerun variance in repeated benchmark runs and plans the split between them.
 - [retrievalstats](https://github.com/vipul21435/retrievalstats): retrieval metrics against relevance judgments, with paired tests and control for multiple comparisons.
